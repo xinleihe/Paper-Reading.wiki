@@ -1,0 +1,2 @@
+- {Huang18}CTS: A Cellular-based Trajectory Tracking System with GPS-level Accuracy. UbiComp 2018.[reading notes](https://github.com/willingnesshxl/Paper-Reading/issues/1)
+- {Cherian18}ParkLoc: Light-weight Graph-based Vehicular Localization in Parking Garages. UbiComp 2018.[reading notes](https://github.com/willingnesshxl/Paper-Reading/issues/2)
