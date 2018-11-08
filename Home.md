@@ -2,7 +2,7 @@
 
 (Inspired by my advisor [Yang Chen](https://github.com/chenyang03/Reading/wiki))
 ## Social Networks
-### -Online Social Networks
+###    Online Social Networks
 - [Online Social Networks: Surveys](https://github.com/willingnesshxl/Paper-Reading/wiki/OSN-Social-Survey)
 - [Online Social Networks: Social Graph Analysis](https://github.com/willingnesshxl/Paper-Reading/wiki/OSN-Social-Graph)
 - [Online Social Networks: User Behavior Analysis](https://github.com/willingnesshxl/Paper-Reading/wiki/OSN-User-Behavior)
