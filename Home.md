@@ -1,6 +1,6 @@
 # Welcome to the Xinlei He's Paper-Reading wiki! 
 
-(Inspired by my advisor [Yang Chen](https://github.com/chenyang03/Reading/wiki))
+(Inspired by my advisor Prof.[Yang Chen](https://github.com/chenyang03/Reading/wiki))
 ## Social Networks
 #### Online Social Networks
 - [Online Social Networks: Surveys](https://github.com/willingnesshxl/Paper-Reading/wiki/OSN-Social-Survey)
