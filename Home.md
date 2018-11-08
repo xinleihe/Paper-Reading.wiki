@@ -1,5 +1,4 @@
 # Welcome to the Xinlei He's Paper-Reading wiki! 
-The list will be updated continually.
 
 (Inspired by my advisor [Yang Chen](https://github.com/chenyang03/Reading/wiki))
 ## Social Networks
