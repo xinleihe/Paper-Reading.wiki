@@ -1,0 +1,1 @@
+{Gilad_16}Ran Gilad-Bachrach, Nathan Dowlin, Kim Laine, Kristin E. Lauter, Michael Naehrig, John Wernsing.  CryptoNets: Applying Neural Networks to Encrypted Data with High Throughput and Accuracy. ICML 2016.`Using homomorphic encryption technology to neural network testing.(MNIST)`
