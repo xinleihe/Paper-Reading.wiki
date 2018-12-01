@@ -1,1 +1,3 @@
 {Gilad_16}Ran Gilad-Bachrach, Nathan Dowlin, Kim Laine, Kristin E. Lauter, Michael Naehrig, John Wernsing.  CryptoNets: Applying Neural Networks to Encrypted Data with High Throughput and Accuracy. ICML 2016.`Using homomorphic encryption technology to neural network testing.(MNIST)`
+
+{Fengli_17}Fengli et al. Trajectory Recovery From Ash: User Privacy Is {NOT} Preserved in Aggregated Mobility Data. WWW17. `Recovering individual trajectory from aggregated data. [Hungarian Algorithm] [different patterns from day, night and across days]`
