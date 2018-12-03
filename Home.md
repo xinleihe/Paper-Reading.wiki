@@ -1,4 +1,4 @@
-# Welcome to the Xinlei He's Paper-Reading wiki! 
+# Welcome to the Xinlei He's Paper-Reading! 
 
 Inspired by Prof.[Yang Chen](http://chenyang03.wordpress.com)'s [reading wiki](https://github.com/chenyang03/Reading/wiki))
 ## 1 Social Networks
