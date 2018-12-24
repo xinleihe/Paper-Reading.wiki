@@ -1,1 +1,2 @@
 {Fengli_18} Fengli Xu, Guozhen Zhang, Jiaxin Huang, Yong Li, Diyi Yang, Ben Y. Zhao, Fanchao Meng. Understanding Motivations behind Inaccurate Check-ins. CSCW 2018.`Inaccurate checkins in LBSNs(WeChat)`
+{Juntine_18}Characterizing Online Public Discussions through Patterns of Participant Interactions. CSCW 2018.`Cornell and Facebook`[Note](https://github.com/willingnesshxl/Paper-Reading/issues/6)
