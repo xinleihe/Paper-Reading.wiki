@@ -1,0 +1,1 @@
+- {Zhu et al.}Discovering Latent Patterns of Urban Cultural Interactions in WeChat for Modern City Planning.KDD2018[TLDA, WeChat dataset]
