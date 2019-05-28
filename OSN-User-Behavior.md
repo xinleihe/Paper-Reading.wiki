@@ -1,3 +1,4 @@
 - {Fengli_18} Fengli Xu, Guozhen Zhang, Jiaxin Huang, Yong Li, Diyi Yang, Ben Y. Zhao, Fanchao Meng. Understanding Motivations behind Inaccurate Check-ins. CSCW 2018.`Inaccurate checkins in LBSNs(WeChat)`
 - {Juntine_18}Characterizing Online Public Discussions through Patterns of Participant Interactions. CSCW 2018.`Cornell and Facebook`[Note](https://github.com/willingnesshxl/Paper-Reading/issues/6)
 - {Klein_18}Quality Standards, Service Orientation, and Power in Airbnb and Couchsurfing. CSCW 2018.'Airbnb Couchsurfing'[Note](https://github.com/willingnesshxl/Paper-Reading/issues/7)
+-{Lu et al.18}Joint Modeling of Heterogeneous Sensing Data for Depression Assessment via Multi-task Learning. UbComp18. ** Multi-source data,fit-bit **
