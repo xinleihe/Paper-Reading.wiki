@@ -1,0 +1,1 @@
+- {Rezvani15} Identifying Top-k Structural Hole Spanners in Large-Scale Social Networks. CIKM'15. `ap_greedy algorithm`
